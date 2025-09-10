@@ -1,0 +1,113 @@
+
+/* Navbar Base */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.navbar.light {
+  background: var(--bg-light);
+  color: var(--text-light);
+}
+
+.navbar.dark {
+  background: var(--bg-dark);
+  color: var(--text-dark);
+}
+
+/* Logo */
+.navbar-logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+/* Menu */
+.navbar-menu {
+  display: flex;
+  gap: 20px;
+}
+
+.dropbtn {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  color: inherit;
+  padding: 8px;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 120%;
+  left: 0;
+  min-width: 180px;
+  border-radius: 8px;
+  overflow: hidden;
+  z-index: 99;
+}
+
+.navbar.light .dropdown-content {
+  background: var(--card-light);
+  color: var(--text-light);
+}
+
+.navbar.dark .dropdown-content {
+  background: var(--card-dark);
+  color: var(--text-dark);
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px 14px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.dropdown-content a:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Right Side */
+.navbar-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.search-input {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.signin-btn {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+}
+
+.theme-toggle {
+  padding: 6px 12px;
+  border: 1px solid #888;
+  border-radius: 6px;
+  cursor: pointer;
+  background: none;
+  color: inherit;
+}
